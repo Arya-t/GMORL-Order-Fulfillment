@@ -1,6 +1,6 @@
-# Core Experiment: Multi-Period Delivery Network Optimization with Postponement (RL)
+# Multi-Objective Reinforcement Learning for Order Fulfillment with Postponement
 
-This folder is a streamlined standalone package for reproducing the core comparison:
+This folder is a standalone package for reproducing the core comparison:
 
 - `PSL_GCN_Agent` (proposed)
 - `PSL_MLP_Agent`
@@ -55,3 +55,4 @@ python Run_experiment.py --mode eval --size-id 1 --density-id 2 --eval-episodes 
 
 - `mean_demand(1-2).pkl` is loaded if present; otherwise generated automatically.
 - The core package focuses on `size-id=1` (161 clients) for concise reproduction.
+
