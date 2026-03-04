@@ -6,7 +6,7 @@ This folder is a standalone package for reproducing the core comparison:
 - `PSL_MLP_Agent`
 - Benchmark policies: `no_postpone`, `static_5%`, `static_15%`, `static_25%`
 
-## Minimal Files Included
+## Files Included
 
 - `Run_experiment.py` (entry: train/eval/all)
 - `benchmark_policies.py` (benchmark policies + evaluation)
@@ -55,4 +55,5 @@ python Run_experiment.py --mode eval --size-id 1 --density-id 2 --eval-episodes 
 
 - `mean_demand(1-2).pkl` is loaded if present; otherwise generated automatically.
 - The core package focuses on `size-id=1` (161 clients) for concise reproduction.
+
 
